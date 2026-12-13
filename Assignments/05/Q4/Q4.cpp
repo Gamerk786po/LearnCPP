@@ -48,5 +48,7 @@ int main()
     fout << endl;
     fout << "--- Summary --- ";
     fout << "Total Lines: " << totalLines << " | INFO: " << infos << " | WARNING: " << warnings << " | Alerts: " << alerts;
+    fin.close();
+    fout.close();
     return 0;
 }

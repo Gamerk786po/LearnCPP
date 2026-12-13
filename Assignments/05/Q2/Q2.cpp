@@ -59,6 +59,7 @@ void compressString(const char src[], char dest[])
         writeI++;
         i += count;
     }
+    dest[writeI] = '\0';
 }
 int main()
 {
